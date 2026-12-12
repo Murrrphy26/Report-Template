@@ -1,0 +1,37 @@
+\section{Results}
+Highlight any relevant data collected that will be used for the analysis of your work. Depending on the requirements, sometimes just a summary of the data is required, but sometimes the full elaborate data is required. The main thing is to make sure that the data is presented in a clear and easy-to-understand way, usually through figures and tables. Any data that was introduced \textit{must} be discussed and interpreted. 
+
+
+\subsection{Figures and Tables} \label{f:fig}
+Whenever a figure or table is introduced into the report, the first thing to make sure of is that the table or figure can provide additional support to the report. If the information can be included as text in the main text of the report while the figure will not provide extra visual aid, the figure is considered pointless and should be omitted from the report.
+
+Figures and tables should be treated as an additional attachment to the report. The main text should specify where it is referring to the figure (even if the figure is right next to where it is used in the text). Figure \ref{fig:TCD} shows the Trinity College Dublin logo \cite{TCD_Logo}. 
+\begin{figure}[htbp!]
+\centering
+\includegraphics[width=0.6\linewidth]{0_title/Trinity_Main_Logo.jpg}
+\caption[Trinity College Dublin logo.]{The logo of Trinity College Dublin. Image taken from the Trinity College Dublin website \cite{TCD_Logo}.}
+\label{fig:TCD}
+\end{figure}
+
+Note that the figure citation and in-text citation were both done, as they are treated as independent of each other. The main text should be written such that the figures and tables are supporting materials for the report. Thus, it should be clear where the figures are utilised in the report. At the same time, the figures should have a descriptive caption. The caption should state what the figure represents, and if applicable, highlight some main things to observe through the figures. The purpose of the caption is to describe the figure used, and act as a description in case the figure was not produced properly. 
+
+Crucially, any figures and tables that are introduced into the report must be referred to in text, to show where the figures are being used in the report. The use of directional reference should be avoided (especially on \LaTeX) given that your figure might not be in the direction that you specified in the text, as the figure might have been relocated while the compiling of the document is being made. `This can be seen in Figure 3.' is a good enough reference to the figure in the text. Additional discussion in figures and tables will be in subsection \ref{f:fig}.
+
+When including a figure or a table (and even an equation), please make sure that they are within the bounds of the margins. Use a new line if that is required. \\
+
+The comments on figures apply as well on tables too. Generally, figures will have captions underneath the figure but tables will have their captions above the graph, although this is not widely enforced. However, similarly, if the content of the table can be easily written in the main text, in a paragraph or bullet points (not recommended), a table should not be used. Table \ref{tab:example} is an example of a table. 
+
+\begin{table}[!h]
+    \centering
+    \begin{tabular}{r|c c}
+        Manipulating var. / \textit{unit} & Responding var. 1 / \textit{unit} & Responding var. 2 / \textit{unit} \\
+        \hline
+        Option 1 & Outcome 1-1 & Outcome 2-1 \\
+        Option 2 & Outcome 2-1 & Outcome 2-2 \\
+    \end{tabular}
+    \caption{Each row should be a different manipulated variable while each column is the corresponding results obtained.}
+    \label{tab:example}
+\end{table}
+
+Please also ensure that the tables and figures are capable of supporting the report. Do not include any figures for aesthetic purposes, nor include any figures that do not provide any additional information that can be outlined in the main text. Furthermore, generally, a figure or graph will provide more information than a table, and the data can be easily extracted and analysed. So, do consider the best method to display your data, observation and analysis. 
+

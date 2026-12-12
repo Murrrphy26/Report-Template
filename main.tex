@@ -1,0 +1,89 @@
+%%% Prepared by Wai Qian Tham, on 4 June 2024. 
+%% Prepared with comments and instructions for report writing. However, the writing guide is specifically for scientific writing, following IEEE guidelines. Do consult library services or any departmental writing guidelines for report writing. 
+%% This main page contains the preamble, and the only content here is the title and the abstract. Other content writing can be done in the .tex files in the other folders. 
+
+\documentclass[a4paper, 11pt]{article} 
+% \documentclass[a4paper, twocolumn]{article}
+
+%% Language and font encodings
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+%% Sets page size and margins
+\usepackage[a4paper,top=2cm,bottom=2cm,left=2.5cm,right=2.5cm,marginparwidth=1.75cm]{geometry}
+\usepackage{setspace}
+\usepackage{booktabs} % 更美观的表格横线
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{subcaption}
+\usepackage[export]{adjustbox}
+\usepackage{float}
+\setstretch{1.05}
+\usepackage{eso-pic}
+
+
+%% Useful packages
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\definecolor{tcdBlue}{RGB}{5, 105, 185}
+\usepackage[colorlinks=true,allcolors=.,urlcolor=blue]{hyperref} % allowing hyperlinking of references. You can set the colour of the links or turn the colorlinks to false if no colour preferable. 
+\usepackage[numbers]{natbib} % for Vancouver numbering style citation. Remove the [numbers] command for author-year Harvard style referencing. 
+
+
+%% optional changes to the style. Comment (Ctrl+/) to remove these options. 
+% change font to sans-serif fonts. 
+% Format chapter headings appropriately to include tcd blue. 
+\usepackage{titlesec}
+\titleformat{\section}[hang]{\normalfont\Large\bfseries}{\thesection}{1em}{}{}
+
+
+%% For nomenclature. Comment away if not used. 
+% \usepackage{nomencl} % for nomenclature
+% \usepackage{etoolbox} % to group nomenclature
+% \usepackage{multicol} % for multiple columns in a page/table
+
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+\begin{document}
+
+\AddToShipoutPictureFG*{%
+    \AtPageUpperLeft{%
+        \put(\LenToUnit{2cm},-\LenToUnit{2cm}){%
+            \raisebox{-\height}{%
+                \includegraphics[width=2cm]{assets/school_logo.png}%
+            }%
+        }%
+    }%
+}
+
+\title{Report Title}
+\author{Yuxuan Feng, ID: 126033910392}
+\date{}
+\maketitle
+
+\textit{\noindent\textbf{Abstract—}}
+\textbf{This is abstract content.}
+
+% Preserve the reference numbering used in the original report.
+\nocite{liu2025embodied,openharmony_robot,openharmony_embodied_101,openharmony_newyear2026,kaihong_mrobots2025,yan_gosim2024,jaka_minicobo,deeprobotics_lite3,openharmony_overview,distributed_softbus,huawei_agentic2026}
+
+% \tableofcontents % Optional. Remove if unnecessary (or ugly). 
+% \input{Addendum/nomenclature} % Optional. Remove if unnecessary. 
+% \input{1/background_motivation} % introduction to the report. 
+% \input{2/problems} % background of article or theory
+% \input{3/technical_approaches} % methodology
+% \input{4/significance} % elaborating on the results
+
+
+%% References
+% \bibliographystyle{unsrtnat} % Vancouver reference style (numbering). 
+% \bibliography{B_bibs/bibliography}
+% \addcontentsline{toc}{section}{Bibliography}
+
+%% Appendices
+% \input{appendix/contribution_statement}
+
+
+\end{document}
